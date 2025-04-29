@@ -3,7 +3,6 @@
 | Task | Prompt |
 | -- | -- |
 | Search | Identify whether particular notes contain information of interest.Example prompt:Using the note at the bottom of this prompt, tell me whether this patient was documented to have  heart failure.
--- | --
 | Extraction | Obtain all abnormal data from a note.Example prompt:From this note, please tell me which data (lab or imaging) is abnormal, the value, and the date it was performed. If possible, please provide the trend on abnormal values
 | Verification | Ensure that this note has all the key components of a progress note for a patient of this severity of illness
 | Classification | Determine the severity of illness of this patient. Is the GPT able to use a scoring system to quantify how sick this patient is? (e.g. https://www.uptodate.com/contents/predictive-scoring-systems-in-the-intensive-care-unit)
