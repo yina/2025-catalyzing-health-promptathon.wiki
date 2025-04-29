@@ -1,15 +1,5 @@
 Case: Find the medical error.
 Below is a history and physical note with a medical error. 
-## Example tasks to try with this theme: ##
-
-| Type | Example |
-| -- | -- |
-| Example |Create a summary of this discharge summary to send to the patient's outpatient primary care physician. |
-| Extraction | Extract all the diagnoses that were relevant to the patient's stay in the hospital. |
-| Verification | Verify that a follow-up appointment with the patient's outpatient physician was established.|
-| Classification | Determine how patient-friendly this document is. What reading level is this written for?|
-| Transformation | Have the AI create a patient and family-friendly version of this discharge summary that can be given to the patient.|
-| Generation |Have the AI make recommendations on what is missing from the discharge summary, and what additional information would make it more complete and helpful.|
 
 ## Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
 
