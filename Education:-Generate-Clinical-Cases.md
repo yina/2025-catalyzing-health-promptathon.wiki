@@ -1,3 +1,6 @@
+Thank you to IIME https://med.nyu.edu/departments-institutes/innovations-medical-education/.
+
+
 ## Task
 
 Use the medical-student created prompt below to author new cases on any clinical topic. This prompt is from: https://medium.com/@eshtatla/5-essential-ai-chatgpt-prompts-every-medical-student-and-doctor-should-be-using-to-10x-their-de3f97d3802a
