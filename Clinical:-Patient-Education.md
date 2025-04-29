@@ -13,7 +13,9 @@ Below is a discharge summary for a sample patient admitted with cellulitis. Your
 | Transformation | Have the AI create a patient and family-friendly version of this discharge summary that can be given to the patient.|
 | Generation |Have the AI make recommendations on what is missing from the discharge summary, and what additional information would make it more complete and helpful.|
 
-## Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
+## Example
+
+Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
 
 
 ```
