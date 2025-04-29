@@ -1,3 +1,5 @@
+Thank you to John Keary in NYU's Technology Opportunities and Ventures.
+
 ## Tasks
 Task | Goal | Prompt
 -- | -- | --
