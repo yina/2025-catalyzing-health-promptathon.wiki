@@ -1,3 +1,5 @@
+Thank you to IIME. https://med.nyu.edu/departments-institutes/innovations-medical-education/
+
 ## Task
 
 Use the prompt below to create a virtual interactive OSCE case in which ChatGPT plays the patient and you are the physician attempting to counsel a patient in a situation where the diagnosis is unknown but you are preparing the patient for discharge from the hospital as emergent causes of chest pain have been ruled out. The modified uncertainty communication checklist included below was initially developed by [Rising et al (2020)](https://pubmed.ncbi.nlm.nih.gov/32101919/) for use in Emergency Medicine and was adapted by Drs. Etherington and Bonifacino for use in Internal Medicine.
