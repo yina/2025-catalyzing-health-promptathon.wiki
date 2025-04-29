@@ -13,7 +13,9 @@ Classify | Classify what NIH study section this proposal should be sent to | Bas
 
 
 
-## Specific Aims (Thank you for Dr. Mann)
+## Specific Aims 
+
+Thank you for Dr. Mann from the https://med.nyu.edu/research/healthcare-innovation-bridging-research-informatics-design-lab/our-research.
 
 ```
 1. Specific Aims
