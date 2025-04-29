@@ -15,6 +15,7 @@ Below is a discharge summary for a sample patient admitted with cellulitis. Your
 
 ## Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
 
+
 ```
 ADMITTING DIAGNOSIS: Preeclampsia superimposed on chronic hypertension and chronic renal insufficiency.
 
