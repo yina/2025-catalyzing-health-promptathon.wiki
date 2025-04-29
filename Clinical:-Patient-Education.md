@@ -1,6 +1,4 @@
-Case: Clinical Patient Education
-
-Below is a discharge summary for a sample patient admitted with cellulitis. Your goal is to use the AI to help you transform the D/C summary into a patient-friendly format. 
+Thank you to obgyn for this example.
 
 ## Tasks ##
 
