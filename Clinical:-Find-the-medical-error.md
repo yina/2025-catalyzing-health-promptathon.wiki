@@ -1,5 +1,10 @@
-Case: Find the medical error.
-Below is a history and physical note with a medical error. 
+## Task 
+
+Find the medical error.
+
+## Example
+
+History and physical note with a medical error. 
 
 ## Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
 
