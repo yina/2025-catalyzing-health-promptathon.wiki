@@ -1,5 +1,12 @@
 ## Tasks
 
+| Task | Goal | Prompt |
+|-- | -- | -- |
+| Summarization | Summarize the main findings of the reviews | Below are six abstracts of heart failure papers in Pubmed.  Summarize the four main findings in one line each:
+| Extraction | Number of participants | How many participants in total were included in these reviews?
+| Classification | Classify the type of review | What types of reviews were performed in each study?
+| Transformation | Create a table of the results | Format the results of each paper in a table with the paper title
+| Generation | Create a follow up research plan based on these papers | write some key unaddressed questions or gaps in the literature as defined by these papers
 
  
 ## Abstracts 
