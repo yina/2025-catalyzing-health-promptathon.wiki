@@ -6,7 +6,7 @@ Find the medical error.
 
 History and physical note with a medical error. 
 
-## Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
+Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
 
 ```
 CHIEF COMPLAINT (1/1): This 62 year old female presents today for evaluation of angina.
